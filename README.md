@@ -1,4 +1,4 @@
-# The umbrella eloped
+# The umbrella got elected
 
 [![make.fun](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68)
 [![rank](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68/dankurniaone/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68/rank.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68)
@@ -6,7 +6,8 @@
 
 My entry for the make.fun contest asking for the funniest one-line
 excuse an umbrella could give for vanishing in the rain. Mine did not
-get lost. It met somebody in the café stand.
+get lost. It won an election in the lost-and-found bin and used the
+office against its owner.
 
 ## Run it
 

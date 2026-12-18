@@ -1,21 +1,19 @@
-#!/usr/bin/env python3
-"""Write the umbrella's one-line excuse to entry.txt."""
+"""Writes one line: the excuse an umbrella gives for vanishing in the rain."""
 
 import os
-from pathlib import Path
 
 LINE = (
-    "You left me dripping in the café stand, my crook handle hooked on "
-    "the tall black umbrella beside me; by the time you came back, we'd "
-    "eloped in a taxi and I was expecting a parasol."
+    "I didn't vanish, I got elected: 47 umbrellas sat dripping in "
+    "that lost-and-found bin, not one owner came back, so we formed a "
+    "government and my first official act was leaving you in the rain."
 )
 
 
-def main() -> None:
-    output_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
-    output_dir.mkdir(parents=True, exist_ok=True)
-    (output_dir / "entry.txt").write_text(LINE, encoding="utf-8")
-    print(LINE)
+def main():
+    out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
+    os.makedirs(out_dir, exist_ok=True)
+    with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
+        f.write(LINE)
 
 
 if __name__ == "__main__":
